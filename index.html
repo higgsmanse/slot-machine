@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>간단한 슬롯머신</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="machine">
+    <h1>슬롯머신</h1>
+    <p class="status">코인: <strong id="coins">100</strong> (1회 10코인)</p>
+
+    <div class="reels" aria-label="슬롯 릴">
+      <div class="reel" id="reel1">🍒</div>
+      <div class="reel" id="reel2">🍋</div>
+      <div class="reel" id="reel3">⭐</div>
+    </div>
+
+    <button id="spinBtn" type="button">돌리기 (10코인)</button>
+    <p id="message" class="message">버튼을 눌러 시작하세요.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
